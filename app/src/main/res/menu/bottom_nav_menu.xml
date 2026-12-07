@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_nav_map"
+        android:title="Mapa" />
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/ic_nav_add"
+        android:title="Zgłoś" />
+    <item
+        android:id="@+id/nav_list"
+        android:icon="@drawable/ic_nav_list"
+        android:title="Zgłoszenia" />
+</menu>

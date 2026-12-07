@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NaprawmyTG" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#FFD100</item>
+        <item name="colorOnPrimary">#111111</item>
+        <item name="colorSecondary">#111111</item>
+        <item name="colorOnSecondary">#FFD100</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+    </style>
+</resources>
